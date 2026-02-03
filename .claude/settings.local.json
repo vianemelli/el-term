@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(npm run typecheck:*)",
+      "Bash(npm run build:*)",
+      "Bash(ssh -o StrictHostKeyChecking=no root@92.63.177.191 \"cd /var/www/el-term && ls -la\")",
+      "Bash(ssh:*)"
+    ]
+  }
+}
